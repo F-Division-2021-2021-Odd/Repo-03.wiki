@@ -22,3 +22,9 @@ Introduction
 ![machine](https://www.tripsavvy.com/thmb/CZJ7gc_0ZVQZnvdVVLyR2VIT2zw=/480x480/smart/filters:no_upscale()/uniqlo-to-go-5a2eefae0c1a8200377360d1.jpg)
 
 
+
+Local image
+
+![Local image](https://github.com/F-Division-2021-2021-Odd/Repo-03/blob/main/Dispense%20machine.jpg?raw=true)
+
+
