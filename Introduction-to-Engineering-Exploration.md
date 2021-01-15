@@ -1,4 +1,4 @@
-# Automatic item dispensse machine
+# Automatic item dispense machine
  
 ## Project
  
