@@ -1,3 +1,4 @@
+
 # Automatic item dispense machine
  
 ## Project
@@ -14,3 +15,10 @@ Introduction
 |3|Nidhi|01fe20bbt018|
 |4|Patil|01fe20bce001|
 |5|Aanchal|01fe20bar009|
+
+
+  Machine
+
+![machine](https://www.tripsavvy.com/thmb/CZJ7gc_0ZVQZnvdVVLyR2VIT2zw=/480x480/smart/filters:no_upscale()/uniqlo-to-go-5a2eefae0c1a8200377360d1.jpg)
+
+
