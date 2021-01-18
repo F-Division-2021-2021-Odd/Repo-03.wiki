@@ -1,3 +1,6 @@
+![dispensing machine](https://www.autocrib.com/assets/445.png)
+
+
 # engineering exploration
 ## need statement
 ### item dispensing machine
