@@ -22,6 +22,15 @@
 |The machine should be compact||It takes 1 minute to dispense 2 keys|
 |||The dimension of machine 1.5*1.5*1.5 ft|
 |||Weight of the machine maximum 2kgs|
+||Refilling the keys|
+||Display information|
+||Provision to hold the keys|
+||Collecting the information|
+||Secured locker facility|
+||Dropping targeted amount of keys|
+||On and off system|
+||Dispense the keys|
+||Alert when product is dispensed|
 
          
 
