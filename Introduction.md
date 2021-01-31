@@ -5,7 +5,7 @@
 ### Here are the requirements of the client and the solutions to it.
 |Sl.no|Question|Answer|
 |-----|--------|------|
-|1|What is the budget?|The budget is of Rs.5000|
+|1|What is the budget?|The budget is of Rs.3000|
 |2|What is the time limit to deliver the machine?|The time limit to deliver the machine is 3months|
 |3|What is the time limit to dispense the keys?|The minimum time limit is 1 minute for 2 keys.|
 |4|What is the size of the dispenser?|The dispenser comprises of 1.5*1.5*1.5 ft|
@@ -18,7 +18,7 @@
 
 |Objectives|Functions|Constraints|
 |----------|---------|-----------|
-|It alerts after 3 hours of working for power conservation|The maximum time limit for the machine to work is 3 hours in a day|The budget constitutes Rs.5000|
+|It alerts after 3 hours of working for power conservation|The maximum time limit for the machine to work is 3 hours in a day|The budget constitutes Rs.3000|
 |The machine is fixed||The maximum time to design the machine is 3 months.|
 |The machine should be compact||It takes 1 minute to dispense 2 keys|
 |||The dimension should be 1.5*1.5*1.5 ft|
