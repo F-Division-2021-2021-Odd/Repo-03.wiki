@@ -1,1 +1,0 @@
-## Gathering pertinent information on Automatic Item Dispensing Machine.
