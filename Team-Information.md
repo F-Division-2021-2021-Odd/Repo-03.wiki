@@ -1,6 +1,6 @@
-## Here we are presenting to you the team 03!
+Here we are presenting to you the team 03!
 
-                                ## F-Division
+                                 F-Division
 
 |Sl.no|USN|Name|
 |-----|---|----|
