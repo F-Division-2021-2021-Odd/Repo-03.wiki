@@ -1,1 +1,0 @@
-Design an Automatic key dispensing machine which dispenses a minimum of 2 keys in 1 minute;with a volume of 1.5*1.5*1.5 ft that can work for a maximum of 3 hours in a day. The machine should comprise of a secured locker facility,also alerts after dispensing the keys.
