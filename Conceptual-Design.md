@@ -2,10 +2,10 @@
 
 ## Version 1
 * The machine is fixed.
-* weight of the machine is 2kgs.
-* There are 3 slots in the machine.
+* It should alert after 3 hours of working for power conservation.
+* The machine should be compact.
 
-##  The machine should be fixed,weighing upto 2 kilograms consisting of 3 slots.
+##  The machine should be fixed and compact,with specification to alert after 3 hours of working for power conservation.
 
 # Functions
 
@@ -28,4 +28,4 @@
 
 * 	Alert when the product is dispensed.
 
-
+## Design a machine that should display information as well as collect the information;it should have the provision to hold the keys comprising with secured locker facility.It should be able to drop targeted amount of keys and refill the keys after dispensing ,alerting when the keys are dispensed.
