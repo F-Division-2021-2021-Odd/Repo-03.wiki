@@ -19,17 +19,4 @@
 |9|Alert when the product is dispensed.|
 
 
-# CONSTRAINTS
-Budget: 4000 Rs.
-
-Time Limit To Deliver The Machine: 3 Months
-
-Time Taken To Dispense Keys: 1 minute, 2 keys
-
-Size Of Dispensing Machine: 2 * 2 * 2
-
-Maximum Working Hours In A Day: 3 hours
-
-Weight Of The Machine: maximum 2 kgs
-
-Number Of Slots In a Machine:3 Slots
+ 
