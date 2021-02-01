@@ -29,3 +29,12 @@
 * 	Alert when the product is dispensed.
 
 ## Design a machine that should display information as well as collect the information;it should have the provision to hold the keys comprising with secured locker facility.It should be able to drop targeted amount of keys and refill the keys after dispensing ,alerting when the keys are dispensed.
+
+# Contraints
+## Version 3
+
+* The budget constitutes Rs.3000
+* The maximum time to design the machine is 3 months.
+* It takes 1 minute to dispense 2 keys
+* The dimension should be 1.51.51.5 ft
+* Weight of the machine should be 2 kilograms.
