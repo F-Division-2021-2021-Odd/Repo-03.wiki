@@ -9,10 +9,13 @@ Keys are usually in our hands right when we need those hands for something else,
  * Development and testing.
  * Cryptomathic's approach.
  ## Solutions under development of key dispenser machine
- * automatically dispensing of 1 to 32 keys using pincode.
- * larger cabinets model for dispensing larger key sets.
- * limits liability.
- * optional ultra combination cabinet lock with manager override key.
+ ### - Automatically dispensing of 1 to 32 keys using pincode.
+![32 slots](https://www.dgselect.com/images/uploads/product/3/ES_keywatcher-illuminated-5.jpg)
+ ### -  Larger cabinets model for dispensing larger key sets.
+![large cabinets](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT29H27FLw47kD6kv7cHCXFSb8f0v7O9aIpZA&usqp=CAU)
+ ### - liability.
+
+###  - optional ultra combination cabinet lock with manager override key.
 
 ## references
  * https://www.cryptomathic.com/news-events/blog/how-to-solve-the-biggest-problems-with-key-management
