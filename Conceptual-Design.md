@@ -10,22 +10,22 @@
 # Functions
 
 ## Version 2
-1.	Refilling the keys.
+* 	Refilling the keys.
 
-2.	Display information.
+* 	Display information.
 
-3.	Provision to hold the keys.
+* 	Provision to hold the keys.
 
-4.	Collecting the information.
+* 	Collecting the information.
 
-5.	Secured locker facility.
+* 	Secured locker facility.
 
-6.	Dropping targeted amount of keys.
+* 	Dropping targeted amount of keys.
 
-7.	On and off system.
+* 	On and off system.
 
-8.	Dispense the keys.
+* 	Dispense the keys.
 
-9.	Alert when the product is dispensed.
+* 	Alert when the product is dispensed.
 
 
